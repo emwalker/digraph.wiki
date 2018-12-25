@@ -1,10 +1,2 @@
-To to:
-- [ ] Updating the title of a link
-- [ ] Deleting a link
-- [ ] Deleting a topic
-- [ ] Updating the topics on a link
-- [ ] Inbox
-- [ ] Search box
-- [ ] Filters
-- [ ] Event log
-- [ ] Time travel
+Questions:
+- Does "Programming languages" belong under "Language and languages"?  The concern is that searching under "Language and languages" will bring up a lot of irrelevant results in many cases.
