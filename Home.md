@@ -8,7 +8,9 @@ Following are some use cases are being tackled or that might eventually be addre
 5. Keeping track of research for an academic paper that is being researched and written
 6. Finding reading material for a new topic of personal interest
 
-## Use case: Keeping track of personal bookmarks (under development)
+## Use case: Keeping track of personal bookmarks
+
+*Under development*
 
 I'm someone who reads a lot of long-form journalism.  I visit sites like Hacker News and Reddit periodically throughout the day while I'm waiting for on something at work, but I don't have time to do more than skim the articles at that point.  I value recommendations of others more than simply searching for and finding things in Google, and I appreciate how easy it is to lose track of a recommendation. So I'd like to be able to save these links so that I can come back to them later on, perhaps in the evening, or over the weekend, or maybe months later, and finally read the article or blog post that I didn't have time to read at the time that I came across it.
 
