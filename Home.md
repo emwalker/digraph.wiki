@@ -1,8 +1,9 @@
-## Questions
-- Does "Programming languages" belong under "Language and languages"?  The concern is that searching under "Language and languages" will bring up a lot of irrelevant results in many cases.
-- Should Russia be placed under Europe and Asia (two categories), or should some other approach be used (e.g., having European Russia and Asian Russia beneath Russia, parallel to Europe and Asia)?
+# Use cases
 
-## Contexts
-- Possibly public, possibly private to a department within an organization.
-- m-n contexts to links.  A link can have many contexts, and a context contains many links.
-- Might or might not provide the basis for implementing an inbox.
+Following are some use cases are being tackled or that might eventually be addressed:
+1. Keeping track of personal bookmarks
+2. Receiving notifications about new links that have been added to a topic of interest
+3. Keeping track of research for a newspaper article that is being researched and written
+4. Fact-checking statements in an article that has been published
+5. Keeping track of research for an academic paper that is being researched and written
+6. Finding reading material for a new topic of personal interest
