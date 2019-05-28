@@ -1,5 +1,3 @@
-# Use cases
-
 Following are some use cases are being tackled or that might eventually be addressed:
 1. Keeping track of personal bookmarks
 2. Receiving notifications about new links that have been added to a topic of interest
