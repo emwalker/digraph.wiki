@@ -17,7 +17,7 @@ I'm someone who reads a lot of long-form journalism.  I also visit sites like Ha
 
 Because I occasionally engage in technical discussions on the Internet, I'd also like to be able to get back to things I've read in the past so that I can review them for specific details that I might not be remembering correctly. Looking through the browser bookmark history can take a long time, and even if I find something, it can be easy to lose again and may be like finding a needle in a haystack.  Ideally it wouldn't be that hard to get back to things I've read in the past, and having a sense of what the topic was about and remembering one or two identifying details would be enough to quickly get back to whatever it was that I had read.
 
-It might not be obvious right now whether a link will be of interest for some reason later on, so I don't want to have to put too much effort into evaluating whether I want to add it to the system. I'd like to be able to just plunk it in without having to think about things.  But I also don't want it to clutter things up later on when I'm looking through links in the same general area.
+It might not be obvious right now whether a link will be of interest for some reason later on, so I don't want to have to put too much effort into evaluating whether I want to add it to the system. I'd like to be able to just plunk it in without having to think about things.  But I also don't want it to clutter a topic up later on when I'm looking through links in the same general area.
 
 ## Use case: Receiving notifications about a narrow topic of interest
 
