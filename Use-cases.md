@@ -5,6 +5,7 @@ Following are some use cases are being tackled or that might eventually be addre
 4. Fact-checking statements in a claim that has been made in the media
 5. Keeping track of research for an academic paper
 6. Finding reading material for a new topic of personal interest
+7. Keeping track of research for a legal proceeding
 
 ## Use case: Keeping track of personal bookmarks
 
@@ -42,3 +43,7 @@ I'm (hypothetically) carrying out research for an article that will be published
 ## Use case: Finding reading material for a new topic of personal interest
 
 I'm a layman interested in learning about a new niche topic I've just heard about.  I can consult the Wikipedia article, but I'd also like to browse through a list of relevant newspaper and journal articles that are relevant to the topic.  I'd like the list of sources to consult to be more curated than a web search and less curated than the sources that can be referenced in the Wikipedia article, and I'd like to be able to adjust the filters that apply to what is shown to be more or less permissive, depending on how much time and energy I have.
+
+## Use case: Keeping track of research for a legal proceeding
+
+I'm a (hypothetical) lawyer, and I'd like to collect together research on a legal proceeding, such as a defense for an individual or organization that has been sued. I'm going to need to organize and cross reference numerous legal authorities in addition to other sources and possibly put together a chronology of events.
