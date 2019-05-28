@@ -1,4 +1,4 @@
-Following are some use cases are being tackled or that might eventually be addressed:
+Following are some use cases for [Digraph](https://digraph.app/) are being tackled or that might eventually be addressed:
 1. Keeping track of personal bookmarks
 2. Receiving notifications about new links that have been added to a topic of interest
 3. Keeping track of research for a newspaper article
