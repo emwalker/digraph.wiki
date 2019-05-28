@@ -44,7 +44,7 @@ I'm (hypothetically) carrying out research for an article that will be published
 
 ## Use case: Finding reading material for a new topic of personal interest
 
-I'm a layman interested in learning about a new niche topic I've just heard about.  I can consult the Wikipedia article, but I'd also like to browse through a list of relevant newspaper and journal articles that are relevant to the topic.  I'd like the list of sources to consult to be more curated than a web search and less curated than the sources that can be referenced in the Wikipedia article, and I'd like to be able to adjust the filters that apply to what is shown to be more or less permissive, depending on how much time and energy I have.
+I'm a layman interested in learning about a niche topic I've just heard about.  I can consult the Wikipedia article, but I'd also like to browse through a list of relevant newspaper and journal articles that are relevant to the topic.  I'd like the list of sources to consult to be more curated than a web search and less curated than the sources that can be referenced in the Wikipedia article, and I'd like to be able to adjust the filters that apply to what is shown to be more or less permissive, depending on how much time and energy I have.
 
 ## Use case: Keeping track of research for a legal proceeding
 
