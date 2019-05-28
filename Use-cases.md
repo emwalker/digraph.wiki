@@ -28,6 +28,6 @@ I'll need to be able to provide support for each statement in the article, so I'
 - Statement: so and so was present in May when the decision was made
   * Source 1 [supports]
   * Source 2 [neutral/context]
-  * Source 3 [does not support]
-  * Source 4 [does not support]
+  * Source 3 [contradicts]
+  * Source 4 [contradicts]
 
