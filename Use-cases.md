@@ -31,6 +31,6 @@ I'll need to be able to provide support for each statement in the article, so I'
   * Source 3 [contradicts]
   * Source 4 [contradicts]
 
-## Fact-checking statements in a claim that has been made in the media
+## Fact-checking statements that have been made in the media
 
 I'm (hypothetically) analyzing each statement made by a public figure and determining whether there is support for the statement, or whether there is information that contradicts the statement.  I will be presenting the conclusions online.  I will gather much more than I'll want to present, but I'll want to keep everything around for later reference if needed.  (This use case is similar to the newspaper article one.)
