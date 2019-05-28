@@ -34,3 +34,11 @@ I'll need to be able to provide support for each statement in the article, so I'
 ## Use case: Fact-checking statements that have been made in the media
 
 I'm (hypothetically) analyzing each statement made by a public figure and determining whether there is support for the statement, or whether there is information that contradicts the statement.  I will be presenting the conclusions online.  I will gather much more than I'll want to present, but I'll want to keep everything around for later reference if needed.  (This use case is similar to the newspaper article one.)
+
+## Use case: Keeping track of research for an academic paper
+
+I'm (hypothetically) carrying out research for an article that will be published in an academic journal. In addition to all of the above, I'll need to be able to generate a bibliography with sources formatted for a specific journal reference style.  Research for each such article that I carry out is a project of limited duration.
+
+## Use case: Finding reading material for a new topic of personal interest
+
+I'm a layman interested in learning about a new niche topic I've just heard about.  I can consult the Wikipedia article, but I'd also like to browse through a list of relevant newspaper and journal articles that are relevant to the topic.  I'd like the list of sources to consult to be more curated than a web search and less curated than the sources that can be referenced in the Wikipedia article, and I'd like to be able to adjust the filters that apply to what is shown to be more or less permissive, depending on how much time and energy I have.
