@@ -3,9 +3,9 @@
 Following are some use cases are being tackled or that might eventually be addressed:
 1. Keeping track of personal bookmarks
 2. Receiving notifications about new links that have been added to a topic of interest
-3. Keeping track of research for a newspaper article that is being researched and written
+3. Keeping track of research for a newspaper article
 4. Fact-checking statements in an article that has been published
-5. Keeping track of research for an academic paper that is being researched and written
+5. Keeping track of research for an academic paper
 6. Finding reading material for a new topic of personal interest
 
 ## Use case: Keeping track of personal bookmarks
@@ -21,3 +21,15 @@ It might not be obvious right now whether a link will be of interest for some re
 ## Receiving notifications about a narrow topic of interest
 
 I'm a regular reader of Reddit and Hacker News, which I follow in order to keep tabs on technical subjects of interest.  But I'm not interested in everything that is submitted.  It would be nice to be able to receive notifications when links are submitted to relatively narrow topics of interest — remote work, postgres, Golang, social media moderation, etc.
+
+## Keeping track of research for a newspaper article
+
+I'm (hypothetically) carrying out research for an article that will be published in a publication like the New Yorker, Vox, the Guardian or the New York Times.  There's a million details that I'm going to need to keep track of, much of it online, and I'd like a way to arrange that information in the specific context of the article that is being written.  Sometimes links that would not be of general interest, e.g., links to spam sites and content mills, might be relevant to what I'm writing, so even though they won't show up in general searches, I'll still be able to get back to everything I gathered and organized for the article.  The article is something that will eventually be published and so is a project of limited duration.
+
+I'll need to be able to provide support for each statement in the article, so I'll need a way to arrange all of the details I've gathered according to individual statements and claims that will be made in the article:
+- Statement: so and so was present in May when the decision was made
+  * Source 1 [supports]
+  * Source 2 [neutral/context]
+  * Source 3 [does not support]
+  * Source 4 [does not support]
+
