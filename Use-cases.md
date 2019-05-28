@@ -2,7 +2,7 @@ Following are some use cases are being tackled or that might eventually be addre
 1. Keeping track of personal bookmarks
 2. Receiving notifications about new links that have been added to a topic of interest
 3. Keeping track of research for a newspaper article
-4. Fact-checking statements in an article that has been published
+4. Fact-checking statements in a claim that has been made in the media
 5. Keeping track of research for an academic paper
 6. Finding reading material for a new topic of personal interest
 
@@ -31,3 +31,6 @@ I'll need to be able to provide support for each statement in the article, so I'
   * Source 3 [contradicts]
   * Source 4 [contradicts]
 
+## Fact-checking statements in a claim that has been made in the media
+
+I'm (hypothetically) analyzing each statement made by a public figure and determining whether there is support for the statement, or whether there is information that contradicts the statement.  I will be presenting the conclusions online.  I will gather much more than I'll want to present, but I'll want to keep everything around for later reference if needed.  (This use case is similar to the newspaper article one.)
