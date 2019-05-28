@@ -20,7 +20,7 @@ It might not be obvious right now whether a link will be of interest for some re
 
 I'm a regular reader of Reddit and Hacker News, which I follow in order to keep tabs on technical subjects of interest.  But I'm not interested in everything that is submitted.  It would be nice to be able to receive notifications when links are submitted to relatively narrow topics of interest — remote work, postgres, Golang, social media moderation, etc.
 
-## Keeping track of research for a newspaper article
+## Use case: Keeping track of research for a newspaper article
 
 I'm (hypothetically) carrying out research for an article that will be published in a publication like the New Yorker, Vox, the Guardian or the New York Times.  There's a million details that I'm going to need to keep track of, much of them online, and I'd like a way to arrange that information in the specific context of the article that is being written.  Sometimes links that would not be of general interest, e.g., links to spam sites and content mills, might be relevant to what I'm writing, so even though they won't show up in general searches, I'll still be able to get back to everything I gathered and organized for the article.  The article is something that will eventually be published and so is a project of limited duration.
 
@@ -31,6 +31,6 @@ I'll need to be able to provide support for each statement in the article, so I'
   * Source 3 [contradicts]
   * Source 4 [contradicts]
 
-## Fact-checking statements that have been made in the media
+## Use case: Fact-checking statements that have been made in the media
 
 I'm (hypothetically) analyzing each statement made by a public figure and determining whether there is support for the statement, or whether there is information that contradicts the statement.  I will be presenting the conclusions online.  I will gather much more than I'll want to present, but I'll want to keep everything around for later reference if needed.  (This use case is similar to the newspaper article one.)
