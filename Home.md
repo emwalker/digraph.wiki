@@ -1,11 +1,11 @@
 Following are some use cases for [Digraph](https://digraph.app/) that are being tackled or that might eventually be addressed:
 1. Keeping track of personal bookmarks
 2. Receiving notifications about new links that have been added to a narrow topic of interest
-3. Keeping track of research for a newspaper article
+3. Finding reading material for a new topic of personal interest
 4. Fact-checking statements that have been made in the media
 5. Keeping track of research for an academic paper
-6. Finding reading material for a new topic of personal interest
-7. Keeping track of research for a legal proceeding
+6. Keeping track of research for a legal proceeding
+7. Keeping track of research for a newspaper article
 
 ## Use case: Keeping track of personal bookmarks
 
@@ -21,29 +21,37 @@ It might not be obvious right now whether a link will be of interest for some re
 
 I'm a regular reader of Reddit and Hacker News, which I follow in order to keep tabs on technical subjects of interest.  But I'm not interested in everything that is submitted.  It would be nice to be able to receive notifications when links are submitted to relatively narrow topics of interest — remote work, postgres, Golang, social media moderation, etc.
 
-## Use case: Keeping track of research for a newspaper article
+## Use case: Finding reading material for a new topic of personal interest
 
-I'm (hypothetically) carrying out research for an article that will be published in a publication like the New Yorker, Vox, the Guardian or the New York Times.  There's a million details that I'm going to need to keep track of, much of them online, and I'd like a way to arrange that information in the specific context of the article that is being written.  Sometimes links that would not be of general interest, e.g., links to spam sites and content mills, might be relevant to what I'm writing, so even though they won't show up in general searches, I'll still be able to get back to everything I gathered and organized for the article.  The article is something that will eventually be published, and so the supporting research is a project of limited duration. Over time there will be many such projects that will accumulate.
+I'm a layman interested in learning about a niche topic I've just heard about.  I can consult the Wikipedia article and the links that it points to. But I'd also like to browse through a list of newspaper and journal articles that are relevant to the topic.  I'd like the list of sources to consult to be more curated than a web search and less curated than the sources that Wikipedia allows in an article, and I'd like to be able to adjust the filters that apply to what is shown to be more or less permissive, depending on how much time and energy I have and on what I'm doing.
 
-I'll need to be able to provide support for each statement in the article, so I'll want a way to arrange all of the details I've gathered according to individual statements and claims that will be made in the article:
+## Use case: Fact-checking statements that have been made in the media
+
+I'm (hypothetically) analyzing each statement made by a public figure or in a newspaper article and determining whether there is support for the statement or whether there is information that contradicts the statement.  I will be presenting the conclusions online.  I will gather much more information than I'll want to present, but I'll want to keep everything around for later reference if needed.
+
+I'll want a way to arrange all of the details I've gathered according to individual statements and claims that will be made in the text being analyzed:
 - Statement: so and so was present in May when the decision was made
   * Source 1 [supports]
   * Source 2 [neutral/context]
   * Source 3 [contradicts]
   * Source 4 [contradicts]
 
-## Use case: Fact-checking statements that have been made in the media
-
-I'm (hypothetically) analyzing each statement made by a public figure and determining whether there is support for the statement, or whether there is information that contradicts the statement.  I will be presenting the conclusions online.  I will gather much more than I'll want to present, but I'll want to keep everything around for later reference if needed.  (This use case is similar to the newspaper article one.)
-
 ## Use case: Keeping track of research for an academic paper
 
 I'm (hypothetically) carrying out research for an article that will be published in an academic journal. In addition to all of the above, I'll need to be able to generate a bibliography with sources formatted for a specific journal reference style.  Research for each such article that I carry out is a project of limited duration.
 
-## Use case: Finding reading material for a new topic of personal interest
+## Use case: Keeping track of research for a newspaper article
 
-I'm a layman interested in learning about a niche topic I've just heard about.  I can consult the Wikipedia article, but I'd also like to browse through a list of relevant newspaper and journal articles that are relevant to the topic.  I'd like the list of sources to consult to be more curated than a web search and less curated than the sources that can be referenced in the Wikipedia article, and I'd like to be able to adjust the filters that apply to what is shown to be more or less permissive, depending on how much time and energy I have.
+I'm (hypothetically) carrying out research for an article that will be published in a publication like the *New Yorker*, *Vox*, *the Guardian* or *the New York Times*. There are a million details that I'm going to need to keep track of, much of them online, and I'd like a way to arrange that information in the specific context of the article that is being written.  Sometimes links that would not be of general interest, e.g., links to spam sites and content mills, might be relevant to what I'm writing, so even though they won't show up in general searches, I'll still be able to get back to everything I gathered and organized for the article.  The article is something that will eventually be published, and so the supporting research is a project of limited duration. Over time there will be many such projects that will accumulate. (This use case is similar to the newspaper article one.)
+
+*Challenge:* journalists don't want to give away their sources or get scooped, so there's an incentive to be secretive with information, and the risk of having it leak somehow will no doubt be too great to put trust in an online tool.
+
+*Mitigation:* make it easy to set up a personal instance or one internal to an organization?
 
 ## Use case: Keeping track of research for a legal proceeding
 
 I'm a (hypothetical) lawyer, and I'd like to collect together research on a legal proceeding, such as a defense for an individual or organization that has been sued. I'm going to need to organize and cross reference numerous legal authorities in addition to other sources and possibly put together a chronology of events.
+
+*Challenge:* client-attorney privilege and legal strategy no doubt give lawyers an incentive to be very guarded with the full set of their research, allowing them to reveal a subset at the time of their choosing.  So there's an incentive to be secretive with information, and the risk of having it leak somehow will no doubt be too great to put trust in an online tool.
+
+*Mitigation:* make it easy to set up a personal instance or one internal to an organization?
