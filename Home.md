@@ -1,7 +1,7 @@
 Following are some use cases for [Digraph](https://digraph.app/) that are being tackled or that might eventually be addressed:
 1. Keeping track of personal bookmarks
 2. Receiving notifications about new links that have been added to a narrow topic of interest
-3. Finding reading material for a new topic of personal interest
+3. Finding reading material on an unfamiliar topic
 4. Fact-checking statements that have been made in the media
 5. Keeping track of research for an academic paper
 6. Keeping track of research for a legal proceeding
@@ -21,7 +21,7 @@ It might not be obvious right now whether a link will be of interest for some re
 
 I'm a regular reader of Reddit and Hacker News, which I follow in order to keep tabs on technical subjects of interest.  But I'm not interested in everything that is submitted.  It would be nice to be able to receive notifications when links are submitted to relatively narrow topics of interest — remote work, postgres, Golang, social media moderation, etc.
 
-## Use case: Finding reading material for a new topic of personal interest
+## Use case: Finding reading material on an unfamiliar topic
 
 I'm a layman interested in learning about a niche topic I've just heard about.  I can consult the Wikipedia article and the links that it points to. But I'd also like to browse through a list of newspaper and journal articles that are relevant to the topic.  I'd like the list of sources to consult to be more curated than a web search and less curated than the sources that Wikipedia allows in an article, and I'd like to be able to adjust the filters that apply to what is shown to be more or less permissive, depending on how much time and energy I have and on what I'm doing.
 
@@ -40,11 +40,17 @@ I'll want a way to arrange all of the details I've gathered according to individ
 
 I'm (hypothetically) carrying out research for an article that will be published in an academic journal. In addition to all of the above, I'll need to be able to generate a bibliography with sources formatted for a specific journal reference style.  Research for each such article that I carry out is a project of limited duration.
 
+*Challenge:* academics often share information with one another and with the public, but there's also times that they are
+onto something new and don't want to be scooped.
+
+*Mitigation:* make it easy to set up a personal instance or one internal to an organization?
+
 ## Use case: Keeping track of research for a newspaper article
 
 I'm (hypothetically) carrying out research for an article that will be published in a publication like the *New Yorker*, *Vox*, *the Guardian* or *the New York Times*. There are a million details that I'm going to need to keep track of, much of them online, and I'd like a way to arrange that information in the specific context of the article that is being written.  Sometimes links that would not be of general interest, e.g., links to spam sites and content mills, might be relevant to what I'm writing, so even though they won't show up in general searches, I'll still be able to get back to everything I gathered and organized for the article.  The article is something that will eventually be published, and so the supporting research is a project of limited duration. Over time there will be many such projects that will accumulate. (This use case is similar to the newspaper article one.)
 
-*Challenge:* journalists don't want to give away their sources or get scooped, so there's an incentive to be secretive with information, and the risk of having it leak somehow will no doubt be too great to put trust in an online tool.
+*Challenge:* journalists don't want to give away their sources or get scooped, so there's an incentive to be secretive with
+information, and the risk of having it leak somehow will no doubt be too great to put trust in an online tool.
 
 *Mitigation:* make it easy to set up a personal instance or one internal to an organization?
 
@@ -52,6 +58,8 @@ I'm (hypothetically) carrying out research for an article that will be published
 
 I'm a (hypothetical) lawyer, and I'd like to collect together research on a legal proceeding, such as a defense for an individual or organization that has been sued. I'm going to need to organize and cross reference numerous legal authorities in addition to other sources and possibly put together a chronology of events.
 
-*Challenge:* client-attorney privilege and legal strategy no doubt give lawyers an incentive to be very guarded with the full set of their research, allowing them to reveal a subset at the time of their choosing.  So there's an incentive to be secretive with information, and the risk of having it leak somehow will no doubt be too great to put trust in an online tool.
+*Challenge:* client-attorney privilege and legal strategy no doubt give lawyers an incentive to be very guarded with the full
+set of their research, allowing them to reveal a subset at the time of their choosing.  So there's an incentive to be
+secretive with information, and the risk of having it leak somehow will no doubt be too great to put trust in an online tool.
 
 *Mitigation:* make it easy to set up a personal instance or one internal to an organization?
