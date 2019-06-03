@@ -4,8 +4,8 @@ Following are some use cases for [Digraph](https://digraph.app/) that are being 
 3. Finding reading material on an unfamiliar topic
 4. Fact-checking statements that have been made in the media
 5. Keeping track of research for an academic paper
-6. Keeping track of research for a legal proceeding
-7. Keeping track of research for a newspaper article
+6. Keeping track of research for a newspaper article
+7. Keeping track of research for a legal proceeding
 
 ## Use case: Keeping track of personal bookmarks
 
