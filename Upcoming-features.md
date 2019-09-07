@@ -20,8 +20,16 @@ Save the user the trouble of tagging some links with frequently used tags that a
 
 * Add a screen for settings on a repo.
 ** Only show the screen if the person has permissions to configure the settings on the repo.
+* Add a link for getting to the settings for a repo — perhaps a gear icon somewhere.
 * Add a section for tagging rules, with a list of rules that can be edited inline.
-* Add a form for editing a rule.
+* Add a table to hold rules with a reference to the repo for the rule.
+* Add a table to hold patterns for rules with a reference to the table of rules.
+* Add a table to hold topics for rules with a reference to the table of rules.
+* Add a service to upsert a rule.
+* Add a service to delete a rule.
+* Add a mutation to upsert a rule.
+* Add a mutation to delete a rule.
+* Add a form for editing a rule. The form has one (or more?) patterns that can be used to match against a url, a title, and (at some point) the contents of a document. The patterns can be a simple string match or a regex. The form also has an element to choose a tag to apply (or a multi-select of tags to apply?).
 
-Open questions:
+Questions:
 * Should a rule apply only a single topic, or should it be possible to configure a rule to apply multiple topics? Restricting a rule to a single topic keeps things simple.  Allowing a rule to apply several topics might be more convenient.  Perhaps the UI can start out allowing only a single topic, while the tables are modeled to potentially allow additional topics per rule in the future.
