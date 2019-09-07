@@ -34,3 +34,12 @@ Save the user the trouble of tagging some links with frequently used topics that
 
 Questions:
 * Should a rule apply only a single topic, or should it be possible to configure a rule to apply multiple topics? Restricting a rule to a single topic keeps things simple.  Allowing a rule to apply several topics might be more convenient.  Perhaps the UI can start out allowing only a single topic, while the tables are modeled to potentially allow additional topics per rule in the future.
+
+## Make it easy for people to delete their accounts and data
+
+Let's make it easy for people to unregister if they find that the app is not useful to them.
+* Provide a user settings view
+* Provide a link to the view, perhaps from a dropdown under the user icon
+* Provide a red delete button
+  * When the button is clicked, an alert or modal appears and asks them whether they're sure.
+  * If the user confirms, the user settings and private repo are hard deleted.
