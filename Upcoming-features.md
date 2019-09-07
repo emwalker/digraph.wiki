@@ -1,6 +1,6 @@
 Following are some notes on possible features to be built out at some point.
 
-## Google login
+## Logging in with a Google account
 
 Allow people to log in with their Google accounts.
 * Add a boolean field on users to capture whether a person has fully registered their account.
