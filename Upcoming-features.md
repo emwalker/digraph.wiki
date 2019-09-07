@@ -12,4 +12,4 @@ Allow people to log in with their Google accounts.
 ** The potential repo name provided by the user during this second step is cross-checked with GitHub repos and considered invalid if a GitHub repo with the same name exists.  The input field forces the user to choose a GitHub-like repo name by disallowing certain letters and combinations of letters.
 * Once the new user has chosen a valid repo name, account registration will be marked as complete, and the next time the user logs in, they will go straight to the landing page.
 
-The cross-check against GitHub is needed to prevent issues from arising if a GitHub user with the same repo name later attempts to log in.
+The cross-check against GitHub is needed to prevent issues from arising if a GitHub user with the same repo name later attempts to log in. Things should just work for GitHub users without their having to select a different login name.
