@@ -16,7 +16,7 @@ The cross-check against GitHub is needed to prevent issues from arising when a G
 
 ## Automatic tagging of links with topics
 
-Save the user the trouble of tagging some links with frequently used tags that are easy to infer, such as [Articles in the New York Times](https://digraph.app/wiki/topics/d9a1fdd7-5746-4822-af68-a7aef4720aa4). Provide a view or set of views that can be configured by users to automatically apply tags using different patterns and selection criteria.  The matching rules will be specific to a repo.
+Save the user the trouble of tagging some links with frequently used topics that are easy to infer, such as [Articles in the New York Times](https://digraph.app/wiki/topics/d9a1fdd7-5746-4822-af68-a7aef4720aa4). Provide a view or set of views that can be configured by users to automatically apply tags using different patterns and selection criteria.  The matching rules will be specific to a repo.
 
 * Add a screen for settings on a repo.
 ** Only show the screen if the person has permissions to configure the settings on the repo.
