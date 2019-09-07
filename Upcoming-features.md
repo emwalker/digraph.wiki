@@ -13,3 +13,15 @@ Allow people to log in with their Google accounts.
 * Once the new user has chosen a valid repo name, account registration will be marked as complete, and the next time the user logs in, they will go straight to the landing page.
 
 The cross-check against GitHub is needed to prevent issues from arising when a GitHub user with the same account name later attempts to log in. Things should just work for GitHub users without their having to select a different login name.
+
+## Automatic tagging of links with topics
+
+Save the user the trouble of tagging some links with frequently used tags that are easy to infer, such as [Articles in the New York Times](https://digraph.app/wiki/topics/d9a1fdd7-5746-4822-af68-a7aef4720aa4). Provide a view or set of views that can be configured by users to automatically apply tags using different patterns and selection criteria.  The matching rules will be specific to a repo.
+
+* Add a screen for settings on a repo.
+** Only show the screen if the person has permissions to configure the settings on the repo.
+* Add a section for tagging rules, with a list of rules that can be edited inline.
+* Add a form for editing a rule.
+
+Open questions:
+* Should a rule apply only a single topic, or should it be possible to configure a rule to apply multiple topics? Restricting a rule to a single topic keeps things simple.  Allowing a rule to apply several topics might be more convenient.  Perhaps the UI can start out allowing only a single topic, while the tables are modeled to potentially allow additional topics per rule in the future.
