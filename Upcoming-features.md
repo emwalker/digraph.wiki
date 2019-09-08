@@ -1,14 +1,23 @@
 Following are some notes on possible features to be built out at some point.
 
+## Add an account registration step
+
+Let's make sure people know that the topics and links they add to public collections will be permanently available under a license like the CC license so that they aren't caught by surprise by this when they go to delete their account.
+
+* Add a timestamp field on users to capture whether a person has fully registered their account.
+* Add a timestamp field on users to capture whether a person has agreed to the terms of service.
+* When they are logged in for the first time, present a simple terms of service that mentions that their contributions to a public repo like the general collection will be made available under the CC license (or a similar license)
+* If the user agrees, set the terms-of-service timestamp and the registration timestamp.
+* If the user does not agree, delete the account, sign them out and redirect them to the landing page.
+
 ## Logging in with a Google account
 
 Allow people to log in with their Google accounts.
-* Add a boolean field on users to capture whether a person has fully registered their account.
 * Move the GitHub-specific fields on the users table into a separate relation.
 * Add a new table to hold Google-specific fields.
 * Add a "Log in with Google" button to the sign-in page.
-* There will be a two-step workflow.
-  * After clicking on the login button, the user is presented with the Google permissions page and accepts the permissions.  If everything works, the user is then redirected back to Digraph.  If the user has not signed in before, or they have not completed account registration before, they will be presented with a form that asks for the login name to be used.
+* After clicking on the login button, the user is presented with the Google permissions page and accepts the permissions.  If everything works, the user is then redirected back to Digraph.
+  * Extend the registration workflow to have the user choose a "login" name to be used in url paths.  (It's not really a login name, since the user doesn't provide it when logging in, but this is the name used by other services, so we'll use it here as well.)
   * The potential login name provided by the user during this second step is cross-checked with GitHub login names and is considered invalid if an identical GitHub login name exists.  The input field forces the user to choose a GitHub-like login name by disallowing certain letters and combinations of letters.
 * Once the new user has chosen a valid login name, account registration will be marked as complete, and the next time the user logs in, they will go straight to the landing page.
 
