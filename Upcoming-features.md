@@ -1,6 +1,6 @@
 Following are some notes on possible features to be built out at some point.
 
-## Add an account registration step
+## Simple registration workflow
 
 Let's make sure people know that the topics and links they add to public collections will be permanently available under a license like the CC license so that they aren't caught by surprise by this when they go to delete their account.
 
