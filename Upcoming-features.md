@@ -2,7 +2,7 @@ Following are some notes on possible features to be built out at some point.
 
 ## Logging in with a Google account
 
-Allow people to log in with their Google accounts.  Depends on [https://github.com/emwalker/digraph/issues/32].
+Allow people to log in with their Google accounts.  Depends on https://github.com/emwalker/digraph/issues/32.
 * Move the GitHub-specific fields on the users table into a separate relation.
 * Add a new table to hold Google-specific fields.
 * Add a "Log in with Google" button to the sign-in page.
