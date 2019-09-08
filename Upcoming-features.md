@@ -6,6 +6,8 @@ Let's make sure people know that the topics and links they add to public collect
 
 * Add a timestamp field on users to capture whether a person has fully registered their account.
 * Add a timestamp field on users to capture whether a person has agreed to the terms of service.
+* Add a version of the terms of service that was agreed to
+* Add a table of terms of service to capture different versions
 * When they are logged in for the first time, present a simple terms of service that mentions that their contributions to a public repo like the general collection will be made available under the CC license (or a similar license)
 * If the user agrees, set the terms-of-service timestamp and the registration timestamp.
 * If the user does not agree, delete the account, sign them out and redirect them to the landing page.
