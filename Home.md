@@ -67,7 +67,7 @@ secretive with information, and the risk of having it leak somehow will no doubt
 
 ## Use case: Learning about a new topic
 
-Let's stretch our imaginations for a moment and think about Digraph as a crowd-sourced, manually curated search engine, where you can drill down to a topic you don't know much about and look for articles to read to brush up on the topic.  What is needed to make this feasible if there are thousands of people adding links to Digraph?
+Let's stretch our imaginations for a moment and think about Digraph as a crowd-sourced, manually curated search engine, maintained by tens of thousands of users, where you can drill down to a topic you don't know much about and look for articles to read to brush up on the topic.  What is needed to make this feasible if there are thousands of people adding links to Digraph?
 
 First, let's add a notion of a "context" by which a link falls under a topic.  There's an "Everything" context, a "Relevant" context and a "Public" context:
 - Public — links added to a topic are visible to people who are not logged in. Users who can add links to this context need to be trustworthy (we can trust that they're not just adding spam links); they need to have good sense and taste in what constitutes a notable article for a topic; and in the case of very specialized topics, they might need to have relevant expertise. So not everyone can add links to a topic in the "Public" context.
