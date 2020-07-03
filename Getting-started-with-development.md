@@ -1,5 +1,3 @@
-## Getting started with development
-
 Requirements
 
 * Postgres 12
