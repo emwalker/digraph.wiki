@@ -2,7 +2,7 @@ Requirements
 
 * Postgres 12
 * Redis 5
-* Go 1.11
+* Go 1.14
 * Yarn
 
 Set up the project:
